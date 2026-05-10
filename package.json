@@ -1,0 +1,32 @@
+{
+  "name": "nyc-isochrone-heatmap",
+  "version": "1.0.0",
+  "description": "Interactive isochrone heat map of NYC showing travel-time reach across all five boroughs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "NODE_OPTIONS='--experimental-vm-modules' jest",
+    "test:watch": "NODE_OPTIONS='--experimental-vm-modules' jest --watch"
+  },
+  "keywords": [
+    "nyc",
+    "isochrone",
+    "heatmap",
+    "mapbox",
+    "transit"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "mapbox-gl": "^3.23.1",
+    "vite": "^8.0.11"
+  },
+  "devDependencies": {
+    "@jest/globals": "^30.4.1",
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^30.4.1",
+    "jsdom": "^29.1.1"
+  }
+}
